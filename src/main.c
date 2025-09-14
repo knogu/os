@@ -61,8 +61,6 @@ void start_kernel(void *_t __attribute__((unused)), struct platform_info *pi,
 	p = "TESTTEST";
 	puts(p);
 
-	exec(open("test"));
-
 	while (1)
 		cpu_halt();
 

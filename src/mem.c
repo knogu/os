@@ -19,8 +19,9 @@ void mem_init(void* ptr, unsigned long long mem_desc_num, unsigned long long mem
             puth(p->PhysicalStart, 16);
             puts("\r\nNUMBER OF PAGES: ");
             puth(p->NumberOfPages, 16);
+            puts("\r\n");
             page_cnt = p->NumberOfPages;
-            break;
+//            break;
 		}
         p = (struct EFI_MEMORY_DESCRIPTOR *)(
             (unsigned char *)p + mem_desc_unit_size);
